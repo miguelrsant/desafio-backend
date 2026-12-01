@@ -1,4 +1,4 @@
-# API para gerenciamento de tarefas (To-Do)
+# API de tarefas com Django REST Framework
 
 <p align="center">
   <img src="docs/demo.gif" alt="Demonstração da aplicação" width="900">
@@ -303,3 +303,7 @@ Além dos requisitos obrigatórios do desafio, foram implementadas melhorias par
 - Formatação automática de código com Black;
 - Análise estática utilizando Ruff;
 - Banco de dados PostgreSQL executado via Docker Compose.
+
+## Licença
+
+O código original deste projeto está disponível sob a [licença MIT](LICENSE).
